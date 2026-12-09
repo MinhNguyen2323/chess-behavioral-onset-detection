@@ -1,0 +1,68 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "validation_fraction_of_train": 0.2,
+  "folds": 5,
+  "xgb_parameters": {
+    "max_depth": 4,
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "tree_method": "hist",
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "n_jobs": 4
+  },
+  "final_scale_pos_weight": 1725.5671077504726,
+  "versions": {
+    "python": "3.13.18",
+    "pandas": "2.3.3",
+    "numpy": "2.1.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "python_chess": "2.0.0"
+  },
+  "phase_map": {
+    "endgame": 0,
+    "midgame": 1,
+    "opening": 2
+  },
+  "rating_map": {
+    "1000-1500": 0,
+    "1500-2000": 1,
+    "<1000": 2,
+    ">=2000": 3
+  },
+  "features": {
+    "M0 Risk-excess only": null,
+    "M1 XGBoost without risk_score": [
+      "loss_magnitude",
+      "time_pressure",
+      "post_blunder",
+      "complexity_z",
+      "elo",
+      "ply_index",
+      "phase_enc",
+      "bracket_enc"
+    ],
+    "M2 XGBoost with risk_score": [
+      "risk_score",
+      "loss_magnitude",
+      "time_pressure",
+      "post_blunder",
+      "complexity_z",
+      "elo",
+      "ply_index",
+      "phase_enc",
+      "bracket_enc"
+    ]
+  },
+  "threshold_source": "neutral fitting moves, mean + 2 sample SD",
+  "calibration": "fold fitting games; final subtrain games only",
+  "final_fit": "subtrain only; validation-selected threshold; no refit",
+  "risk_definition": "clipped CPL minus fitted OLS slope times phase z-score",
+  "PR-AUC": "average_precision_score",
+  "CV_F1_threshold": 0.5,
+  "SHAP": "raw margin; main figures and table use uniform test sample",
+  "scope": "operational high-loss sequence; no psychological ground truth or causal claim"
+}

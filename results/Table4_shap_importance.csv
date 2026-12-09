@@ -1,0 +1,10 @@
+Feature,Mean |SHAP| with risk_score,Mean |SHAP| without risk_score
+risk_score,8.573078,
+loss_magnitude,0.14730762,0.5900963
+time_pressure,0.33682844,0.22004466
+post_blunder,0.113044314,0.044000495
+complexity_z,0.14803217,0.41804454
+elo,0.28387663,0.37384057
+ply_index,0.5989081,1.5345408
+phase_enc,0.004686372,0.16063768
+bracket_enc,0.003371559,0.002087082

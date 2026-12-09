@@ -1,0 +1,5 @@
+{
+  "M0 Risk-excess only": 1374.5520883327172,
+  "M1 XGBoost without risk_score": 0.950930655002594,
+  "M2 XGBoost with risk_score": 0.9886417984962463
+}

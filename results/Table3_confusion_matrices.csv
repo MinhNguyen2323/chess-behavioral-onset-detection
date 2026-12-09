@@ -1,0 +1,4 @@
+Model,TP,FP,FN,TN
+M0 Risk-excess only,141,4519,20,273952
+M1 XGBoost without risk_score,4,420,157,278051
+M2 XGBoost with risk_score,24,319,137,278152

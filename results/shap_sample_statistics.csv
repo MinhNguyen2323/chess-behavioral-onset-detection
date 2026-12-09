@@ -1,0 +1,3 @@
+Sample,Rows,Onsets,Prevalence
+representative,20000,10,0.0005
+case_enriched,5000,161,0.0322

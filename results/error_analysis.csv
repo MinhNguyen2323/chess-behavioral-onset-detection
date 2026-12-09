@@ -1,0 +1,14 @@
+Model,Error type,Category,Count
+M0 Risk-excess only,FP,short high-risk run,4188
+M0 Risk-excess only,FP,continuation of sustained run,331
+M0 Risk-excess only,FN,true onset,20
+M0 Risk-excess only,TP,true onset,141
+M1 XGBoost without risk_score,FP,below risk threshold,325
+M1 XGBoost without risk_score,FP,short high-risk run,90
+M1 XGBoost without risk_score,FP,continuation of sustained run,5
+M1 XGBoost without risk_score,FN,true onset,157
+M1 XGBoost without risk_score,TP,true onset,4
+M2 XGBoost with risk_score,FP,short high-risk run,318
+M2 XGBoost with risk_score,FP,below risk threshold,1
+M2 XGBoost with risk_score,FN,true onset,137
+M2 XGBoost with risk_score,TP,true onset,24
